@@ -1,7 +1,7 @@
 > [!NOTE]
 > ***Hello, I'm Oleg <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="3%">***
 > 
-> ***A frontend engineer, who take great care in the experience, architecture, and code quality of the things I build.***
+> ***A software engineer, who take great care in the experience, architecture, and code quality of the things I build.***
 > 
 > * 👽 Frontend Developer
 > ☄️[Check my web portfolio,](https://lega-portfolio.vercel.app/)
